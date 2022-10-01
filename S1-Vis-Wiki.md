@@ -1,4 +1,3 @@
-# **S1-Vis Wiki**
 
 Welcome to the Wiki of the S1-Vis project!
 This wiki serves as documentation for the I3 project at the University of Salzburg. It contains all relevant information on the project concept, status, documentation and project management.

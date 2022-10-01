@@ -6,7 +6,9 @@ The following is a series of short demo videos that illustrate how the app funct
 The AOI is drawn by the user as a polygon. When the polygon is closed, the map will automatically center the AOI and zoom on it. The maximum area currently possible is 30x30km (rectangle).
 
 
-https://user-images.githubusercontent.com/66723013/193411736-1f7b729c-be58-4964-831d-d1e411b2d2c1.mp4
+
+https://user-images.githubusercontent.com/66723013/193412125-54d48ead-4daf-4522-80a4-477de8889d66.mp4
+
 
 
 ## Parameter Setting

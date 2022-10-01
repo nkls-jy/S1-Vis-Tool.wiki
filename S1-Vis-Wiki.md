@@ -10,4 +10,5 @@ The last 15 years have seen an increase of applications where geospatial technol
 ## Final Project Poster
 This poster summarizes the main functionalities and concepts of the project:
 
-[final_poster.pdf](https://github.com/nkls-jy/S1-Vis-Tool/files/9690306/final_poster.pdf)
+![Jaggy_Poster](https://user-images.githubusercontent.com/66723013/193410074-4fe83c2f-17b0-4e32-ba8e-d934ef75bdd3.png)
+
